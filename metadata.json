@@ -1,0 +1,6 @@
+{
+  "name": "Garden TVET School — Ngoma",
+  "description": "Garden TVET School (Ngoma) simple student exit permissions, discipline conduct ledger, parent credential linking, and Africa's Talking parent SMS system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
